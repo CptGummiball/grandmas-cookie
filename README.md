@@ -86,8 +86,6 @@ Persönlich.
   zusätzliche deutsche Übersetzungen für die Mods, Teams mit gemeinsamem Fortschritt, eigener Serverpaket-Download
   und ein Abspann nach der Keksübergabe.
 
-**Stand:** Frühe Version 0.1.0 vollständig spielbar
-
 ---
 
 **License / Lizenz:** MIT for the original project content (code, texts, translations, original pictures). Mods,
